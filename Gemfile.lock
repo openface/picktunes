@@ -14,7 +14,7 @@ GEM
       stringio
       time
       uri
-    puma (7.2.0)
+    puma (7.2.1)
       nio4r (~> 2.0)
     rack (3.2.6)
     rack-protection (4.2.0)
